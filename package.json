@@ -1,0 +1,26 @@
+{
+  "name": "p006_p41",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "npx webpack --mode development",
+    "build": "npx webpack --mode production"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "clean-webpack-plugin": "^4.0.0",
+    "html-webpack-plugin": "^5.6.7",
+    "webpack": "^5.106.2",
+    "webpack-cli": "^7.0.2"
+  },
+  "dependencies": {
+    "css-loader": "^7.1.4",
+    "csv-loader": "^3.0.5",
+    "jquery": "^4.0.0",
+    "style-loader": "^4.0.0",
+    "xml-loader": "^1.2.1"
+  }
+}

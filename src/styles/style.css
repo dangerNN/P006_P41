@@ -1,0 +1,21 @@
+@font-face {
+  font-family: 'Roboto';
+  src: url('../assets/Roboto-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+.container {
+    width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    border: 1px solid #df0c0c;
+    border-radius: 5px;
+    background-color: #a319e4;
+
+    h1 {
+        text-align: center;
+        color: #00ff40;
+        font-family: Roboto;
+    }
+}
